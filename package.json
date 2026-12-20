@@ -2,7 +2,7 @@
   "name": "gh-create-release-action",
   "private": true,
   "description": "Create or update a GitHub release, upload assets, and publish it in one safe step.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "type": "module",
   "engines": {
     "node": ">=24"
